@@ -1,0 +1,351 @@
+{
+  "schema": "handson_unified_leaderboard_v1",
+  "updated_utc": "2026-12-12T15:10:46.480595+00:00",
+  "metric": "Native task success; Core-50 and Transfer-16 are task-macro rates. Overall is the 66-task macro mean, weighted by 50 and 16 tasks.",
+  "caveat": "Models differ in observations, action interface, interaction budgets and trial counts. Trained-model overall rates are derived from manuscript suite rates rounded to one decimal place.",
+  "fable_snapshot_complete_original_audit": false,
+  "fable_audited_original_trials": 656,
+  "submission_protocol": "handson-eval-v1; see leaderboard/README.md",
+  "models": [
+    {
+      "model": "TouchWAM-preview",
+      "core_percent": 43.02,
+      "transfer_percent": 1.12,
+      "overall_percent": 32.86,
+      "core_successes": 2151,
+      "core_trials": 5000,
+      "overall_derived_from_rounded_suite_rates": false,
+      "protocol": "handson-eval-v1 (Multi-task policy); http_physical_eef52, horizon 16; 251 reset-rejected candidates skipped",
+      "source": "leaderboard/submissions/20261206_phanes-ai_touchwam-preview",
+      "track": "multi_task",
+      "evaluation": "submitting_team",
+      "contributor": "PHANES AI",
+      "organization": "PHANES AI",
+      "model_type": [
+        "WAM"
+      ],
+      "ranked": true,
+      "submission_id": "20261206_phanes-ai_touchwam-preview",
+      "listed_at": "2026-12-06",
+      "ci95_percent": [
+        32.02,
+        33.71
+      ],
+      "links": {
+        "report": "https://github.com/PhanesAI/TouchWAM/blob/7d025a46f21b98487d7f0b8d8e36f45f023b1923/assets/TouchWAM.pdf",
+        "code": "https://github.com/PhanesAI/TouchWAM/tree/7d025a46f21b98487d7f0b8d8e36f45f023b1923",
+        "checkpoint": "https://huggingface.co/PHANES-AI/TouchWAM-HandsOn/tree/1558ee89059d550aaf27e7f62acf03296cd7ce1e",
+        "artifacts": "https://modelscope.cn/datasets/KAI03013/handson-150k-eval-artifacts-redacted"
+      },
+      "transfer_successes": 9,
+      "transfer_trials": 800
+    },
+    {
+      "model": "FluxVLA-WAM v1.0",
+      "core_percent": 39.34,
+      "transfer_percent": 0.38,
+      "overall_percent": 29.89,
+      "core_successes": 1967,
+      "core_trials": 5000,
+      "overall_derived_from_rounded_suite_rates": false,
+      "protocol": "handson-eval-v1 (Multi-task policy); http_physical_eef52, horizon 16; 247 reset-rejected candidates skipped",
+      "source": "leaderboard/submissions/20261208_fluxvla_fluxvla-wam",
+      "track": "multi_task",
+      "evaluation": "submitting_team",
+      "contributor": "FluxVLA",
+      "organization": "LimX Dynamics",
+      "model_type": [
+        "WAM"
+      ],
+      "ranked": true,
+      "submission_id": "20261208_fluxvla_fluxvla-wam",
+      "listed_at": "2026-12-08",
+      "ci95_percent": [
+        29.05,
+        30.73
+      ],
+      "links": {
+        "report": "https://huggingface.co/limxdynamics/FluxVLAEngine/blob/ea655b11df3a7078c9d36a156998ba6342c86a86/fluxvla_wam_handson_70k/technical_report.md",
+        "code": "https://github.com/FluxVLA/FluxThemis",
+        "checkpoint": "https://huggingface.co/limxdynamics/FluxVLAEngine/tree/ea655b11df3a7078c9d36a156998ba6342c86a86/fluxvla_wam_handson_70k",
+        "artifacts": "https://huggingface.co/datasets/limxdynamics/FluxVLAData/tree/3c1f7e6d0ed3d2b3fcaecad094ad0c81028640a2/HandsOn_eval_v1/fluxvla_wam_70k"
+      },
+      "transfer_successes": 3,
+      "transfer_trials": 800
+    },
+    {
+      "model": "GigaWorld-Policy-0.6",
+      "core_percent": 30.78,
+      "transfer_percent": 0.5,
+      "overall_percent": 23.44,
+      "core_successes": 1539,
+      "core_trials": 5000,
+      "overall_derived_from_rounded_suite_rates": false,
+      "protocol": "handson-eval-v1 (Multi-task policy); openpi_websocket, horizon 16; 248 reset-rejected candidates skipped",
+      "source": "leaderboard/submissions/20261204_gigaai_gigaworld-policy-0.6",
+      "track": "multi_task",
+      "evaluation": "submitting_team",
+      "contributor": "GigaAI Team",
+      "organization": "GigaAI",
+      "model_type": [
+        "WAM"
+      ],
+      "ranked": true,
+      "submission_id": "20261204_gigaai_gigaworld-policy-0.6",
+      "listed_at": "2026-12-04",
+      "ci95_percent": [
+        22.67,
+        24.21
+      ],
+      "links": {
+        "report": "https://arxiv.org/abs/2611.40739",
+        "code": "https://github.com/open-gigaai/giga-world-policy",
+        "checkpoint": "https://huggingface.co/codecodecode123/posttrain-model",
+        "artifacts": "https://huggingface.co/datasets/codecodecode123/hadnson-bench"
+      },
+      "transfer_successes": 4,
+      "transfer_trials": 800
+    },
+    {
+      "model": "OpenWAM",
+      "core_percent": 29.1,
+      "transfer_percent": 0.4,
+      "overall_percent": 22.1,
+      "overall_derived_from_rounded_suite_rates": true,
+      "protocol": "Paper trained checkpoint: 100 planned Core trials/task; 50 planned Transfer trials/task.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "multi_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "National University of Singapore",
+      "model_type": [
+        "WAM"
+      ]
+    },
+    {
+      "model": "FastWAM",
+      "core_percent": 26.4,
+      "transfer_percent": 0.0,
+      "overall_percent": 20.0,
+      "overall_derived_from_rounded_suite_rates": true,
+      "protocol": "Paper trained checkpoint: 100 planned Core trials/task; 50 planned Transfer trials/task.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "multi_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "Tsinghua University",
+      "model_type": [
+        "WAM"
+      ]
+    },
+    {
+      "model": "pi0.5",
+      "core_percent": 24.9,
+      "transfer_percent": 0.1,
+      "overall_percent": 18.9,
+      "overall_derived_from_rounded_suite_rates": true,
+      "protocol": "Paper trained checkpoint: 100 planned Core trials/task; 50 planned Transfer trials/task.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "multi_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "Physical Intelligence",
+      "model_type": [
+        "VLA"
+      ]
+    },
+    {
+      "model": "GPT-6.3 Astra (move_eef)",
+      "core_percent": 18.8,
+      "transfer_percent": 10.0,
+      "overall_percent": 16.666666666666668,
+      "core_successes": 94,
+      "transfer_successes": 16,
+      "core_trials": 500,
+      "transfer_trials": 160,
+      "overall_derived_from_rounded_suite_rates": false,
+      "protocol": "Prompted controller at medium reasoning effort. Ten fixed trials per task with a 100-call limit.",
+      "source": "docs/gpt63-astra-results.md",
+      "track": "zero_shot",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "OpenAI",
+      "model_type": [
+        "VLM",
+        "Agent"
+      ]
+    },
+    {
+      "model": "DM0.5",
+      "core_percent": 21.4,
+      "transfer_percent": 0.9,
+      "overall_percent": 16.4,
+      "overall_derived_from_rounded_suite_rates": true,
+      "protocol": "Paper trained checkpoint: 100 planned Core trials/task; 50 planned Transfer trials/task.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "multi_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "Dexmal",
+      "model_type": [
+        "VLA"
+      ]
+    },
+    {
+      "model": "LingBot-VLA",
+      "core_percent": 19.7,
+      "transfer_percent": 0.0,
+      "overall_percent": 14.9,
+      "overall_derived_from_rounded_suite_rates": true,
+      "protocol": "Paper trained checkpoint: 100 planned Core trials/task; 50 planned Transfer trials/task.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "multi_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "Robbyant",
+      "model_type": [
+        "VLA"
+      ]
+    },
+    {
+      "model": "HY-Embodied",
+      "core_percent": 18.9,
+      "transfer_percent": 0.0,
+      "overall_percent": 14.3,
+      "overall_derived_from_rounded_suite_rates": true,
+      "protocol": "Paper trained checkpoint: 100 planned Core trials/task; 50 planned Transfer trials/task.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "multi_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "Tencent",
+      "model_type": [
+        "VLA"
+      ]
+    },
+    {
+      "model": "Motus",
+      "core_percent": 18.1,
+      "transfer_percent": 0.1,
+      "overall_percent": 13.7,
+      "overall_derived_from_rounded_suite_rates": true,
+      "protocol": "Paper trained checkpoint: 100 planned Core trials/task; 50 planned Transfer trials/task.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "multi_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "Tsinghua University",
+      "model_type": [
+        "WAM"
+      ]
+    },
+    {
+      "model": "Spatial Forcing",
+      "core_percent": 12.4,
+      "transfer_percent": 0.1,
+      "overall_percent": 9.4,
+      "overall_derived_from_rounded_suite_rates": true,
+      "protocol": "Paper trained checkpoint: 100 planned Core trials/task; 50 planned Transfer trials/task.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "multi_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "HKUST (Guangzhou)",
+      "model_type": [
+        "VLA"
+      ]
+    },
+    {
+      "model": "GPT-6.2 Astra (move_eef)",
+      "core_percent": 9.2,
+      "transfer_percent": 3.125,
+      "overall_percent": 7.7272727272727275,
+      "core_successes": 46,
+      "transfer_successes": 5,
+      "core_trials": 500,
+      "transfer_trials": 160,
+      "overall_derived_from_rounded_suite_rates": false,
+      "protocol": "Prompted controller at medium reasoning effort. Ten fixed trials per task with a 100-call limit.",
+      "source": "docs/gpt62-astra-results.md",
+      "track": "zero_shot",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "OpenAI",
+      "model_type": [
+        "VLM",
+        "Agent"
+      ]
+    },
+    {
+      "model": "Fable 5.2 (move_eef)",
+      "core_percent": 5.2,
+      "transfer_percent": 1.875,
+      "overall_percent": 4.393939393939394,
+      "core_successes": 26,
+      "transfer_successes": 3,
+      "core_trials": 500,
+      "transfer_trials": 160,
+      "overall_derived_from_rounded_suite_rates": false,
+      "protocol": "Post-hoc 100-response cutoff of original 500-call trajectories; not a 100-call rerun.",
+      "source": "docs/fable52-results.md",
+      "track": "zero_shot",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "Anthropic",
+      "model_type": [
+        "VLM",
+        "Agent"
+      ]
+    },
+    {
+      "model": "GPT-6 (move_eef)",
+      "core_percent": 5.2,
+      "transfer_percent": 1.875,
+      "overall_percent": 4.393939393939394,
+      "core_successes": 26,
+      "transfer_successes": 3,
+      "core_trials": 500,
+      "transfer_trials": 160,
+      "overall_derived_from_rounded_suite_rates": false,
+      "protocol": "Prompted controller; recorded context and call budgets vary across completed trials.",
+      "source": "docs/gpt6-results.md",
+      "track": "zero_shot",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": true,
+      "organization": "OpenAI",
+      "model_type": [
+        "VLM",
+        "Agent"
+      ]
+    },
+    {
+      "model": "DP (single-task)",
+      "core_percent": 9.7,
+      "transfer_percent": null,
+      "overall_percent": null,
+      "overall_derived_from_rounded_suite_rates": false,
+      "protocol": "Core-only single-task reference; 38 tasks use an earlier goal sampler. Not ranked across 66 tasks.",
+      "source": "https://arxiv.org/abs/2610.26765",
+      "track": "single_task",
+      "evaluation": "handson_team",
+      "contributor": "HandsOn team",
+      "ranked": false,
+      "organization": "Columbia University",
+      "model_type": [
+        "DP"
+      ]
+    }
+  ]
+}
